@@ -4,6 +4,12 @@ Vire páginas e role PDFs no Mac **sem tocar em nada**: a webcam acompanha a sua
 
 Feito para ler livros em PDF na tela com as mãos livres.
 
+<p align="center">
+  <img src="https://developers.google.com/static/edge/mediapipe/images/solutions/loops/hand_landmarker_processed.webp" alt="MediaPipe Hand Landmarker rastreando uma mão em vídeo" width="480">
+  <br>
+  <sub>MediaPipe Hand Landmarker em ação. Imagem: <a href="https://developers.google.com/edge/mediapipe/solutions/vision/hand_landmarker">Google for Developers</a>, licença <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</sub>
+</p>
+
 ## Como funciona
 
 ```
