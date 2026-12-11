@@ -13,6 +13,10 @@ Webcam ──► OpenCV ──► MediaPipe Hand Landmarker ──► classify()
 
 1. **OpenCV** (`opencv-python`) captura os quadros da webcam e desenha a janela de preview.
 2. **MediaPipe Hand Landmarker** recebe cada quadro e devolve **21 landmarks** da mão (pulso, articulações e pontas dos dedos, com x/y/z normalizados). Por dentro são dois modelos leves (detector de palma e localizador de pontos) empacotados em `hand_landmarker.task`, que rodam na CPU via LiteRT/XNNPACK. O modelo (~8 MB) é baixado automaticamente na primeira execução.
+   ![Os 21 landmarks da mão no MediaPipe](docs/hand_landmarks.png)
+
+   A numeração segue a do MediaPipe. Veja também o [guia oficial do Hand Landmarker](https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker).
+
 3. **`classify()`** transforma os pontos em gestos com regras geométricas simples:
    - um dedo está esticado quando a ponta fica mais longe do pulso do que a articulação do meio;
    - a pinça é a ponta do polegar (ponto 4) encostada na ponta do indicador (ponto 8).
@@ -113,6 +117,7 @@ Documentação: <https://ai.google.dev/edge/mediapipe/solutions/guide>
 hand_scroll.py      # script completo
 requirements.txt    # mediapipe, opencv-python, pyobjc-framework-Quartz
 .gitignore          # ignora o modelo baixado e o venv
+docs/hand_landmarks.png  # diagrama dos 21 pontos da mão
 ```
 
 ## Limitações
